@@ -1,0 +1,6 @@
+development/
+.DS_Store
+.scratchpad/
+__pycache__/
+.venv
+
